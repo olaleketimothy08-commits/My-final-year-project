@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c7a">
+  <title>Administrator sign in | GVU MemoFlow</title>
+  <link rel="stylesheet" href="../assets/css/secure-admin.css">
+  <script src="../assets/js/admin-login.js" defer></script>
+</head>
+<body class="admin-login-page">
+  <main class="login-layout">
+    <section class="login-card-wrap">
+      <form class="login-card" id="admin-login-form">
+        <a class="admin-brand admin-login-brand" href="../index.html">
+          <img src="../images/gvu-logo.png" alt="Glorious Vision University">
+          <span><strong>GVU <b>MemoFlow</b></strong><small>ADMINISTRATIVE PORTAL</small></span>
+        </a>
+        <div class="login-card-heading">
+          <span class="eyebrow">ADMINISTRATOR PORTAL</span>
+          <h2>Sign in</h2>
+          <p>Use your assigned administrator credentials.</p>
+        </div>
+        <label class="admin-field">Username or email
+          <input name="usernameOrEmail" autocomplete="username" maxlength="254" required placeholder="Enter your username or email">
+        </label>
+        <label class="admin-field">Password
+          <span class="password-field">
+            <input id="admin-password" name="password" type="password" autocomplete="current-password" required maxlength="128" placeholder="Enter your password">
+            <button type="button" class="password-toggle" data-password-toggle aria-label="Show password" aria-pressed="false">Show</button>
+          </span>
+        </label>
+        <label class="admin-field">Administrative position
+          <select name="role" required>
+            <option value="">Select your assigned position</option>
+            <option>Vice Chancellor</option>
+            <option>Registrar</option>
+            <option>Bursar</option>
+            <option>Head of Campus</option>
+            <option>Dean</option>
+            <option>Head of Department</option>
+          </select>
+        </label>
+        <button class="primary-button login-submit" type="submit">Sign in<span aria-hidden="true">→</span></button>
+        <button class="demo-admin-button hidden" id="use-demo-admin" type="button">Use demo admin</button>
+        <button class="forgot-password" id="forgot-password" type="button">Forgot your password?</button>
+        <p class="login-message" id="login-message" role="status" aria-live="polite"></p>
+        <p class="forgot-help hidden" id="forgot-help">For account recovery, contact the university IT administrator or Registrar.</p>
+        <a class="back-to-site" href="../index.html">← Return</a>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

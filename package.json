@@ -1,0 +1,15 @@
+{
+  "name": "gvu-memoflow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GVU MemoFlow web application",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "admin:bootstrap": "node scripts/create-first-admin.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
